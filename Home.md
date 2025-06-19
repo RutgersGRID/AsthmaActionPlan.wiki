@@ -135,8 +135,8 @@ Each story includes embedded questions that pause the narrative to assess learne
 - Karen
 
 **Development Team:**
-- Project Lead: [Your Name]
-- Former Student Developer: Adi (completed May 8th)
+- Project Lead: Kenny Chen
+- Former Student Developer: Adi Barbut (completed May 8th, 2025)
 
 ---
 
