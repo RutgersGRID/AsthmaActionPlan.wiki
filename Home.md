@@ -81,13 +81,25 @@ Each story includes embedded questions that pause the narrative to assess learne
 
 ## 📈 Current Project Status
 
-### Development Progress
-- ✅ **Learning objectives defined** (100% complete)
-- ✅ **Content research completed** (100% complete)
-- ✅ **Script development** (9/9 stories drafted, awaiting review)
-- ✅ **Animation production** (8/9 completed, 1 pending)
-- ⏸️ **Interactive integration** (paused - technical challenges)
-- ⏸️ **Canvas deployment** (pending completion of interactive elements)
+### Detailed Development Status
+
+| Zone | Character | Story Description | Script Status | Animation Status | Playposit Status |
+|------|-----------|-------------------|---------------|------------------|------------------|
+| **Green** | Clara | Video game developer managing asthma while working | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/GREEN%20VIDEO%20(Clara)/1_b6owbs7f) | ⏸️ Paused |
+| **Green** | Matt | Campus walk with well-controlled asthma | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_azwnp4nu) | ⏸️ Paused |
+| **Green** | Margaret | Gym workout with proper asthma prevention | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/Green%20Story%3A%20Margret%20/1_a66dco1o) | ⏸️ Paused |
+| **Yellow** | Ryan | Marathon training with chest tightness | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_fhhct0h4) | ⏸️ Paused |
+| **Yellow** | Jackie/Cindy | Pollen triggers while outdoors | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_6a0lbrbh) | ⏸️ Paused |
+| **Yellow** | Lorraine/Ivory | Video editor with mild wheezing | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_y45253v4) | ⏸️ Paused |
+| **Red** | Madison/Adina | Severe breathing difficulties during lunch | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_893b5mnx) | ⏸️ Paused |
+| **Red** | Connor/Kyle | Struggling to speak during work call | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_8i9cy5ko) | ⏸️ Paused |
+| **Red** | Nate | Severe symptoms while sunbathing | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | ⏸️ Paused | ⏸️ Paused |
+
+### Development Progress Summary
+- **Scripts:** 9/9 For Review (100% drafted, awaiting feedback)
+- **Animations:** 8/9 For Review (89% completed, awaiting feedback)
+- **Playposit Interactive Elements:** 0/9 Paused (interactive quiz integration not started)
+- Each story includes interactive questions asking learners to identify which phase the character is experiencing
 
 ### Key Milestones Achieved
 - Comprehensive educational content research completed
@@ -106,7 +118,7 @@ Each story includes embedded questions that pause the narrative to assess learne
 - **Final Animation:** One remaining animation pending completion
 
 ### Resource Considerations
-- Student worker (Adi) completed work May 8th - transition needed for remaining tasks
+- Student worker (Adi Barbut) completed work May 8th - transition needed for remaining tasks
 - Technical support required for platform integrations
 - Review and feedback process for completed content
 
