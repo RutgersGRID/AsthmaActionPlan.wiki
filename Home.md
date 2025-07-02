@@ -5,7 +5,7 @@
 The **Asthma Action Plan Educational Game** is an interactive Canvas-embedded learning tool designed to teach healthcare education concepts through engaging animated storytelling. This project creates a comprehensive educational experience that helps asthma prevention ambassadors, teachers, and instructors understand the critical components of asthma management.
 
 ### 🎯 Mission Statement
-To provide an engaging, accessible, and educational tool that empowers learners to understand and apply the Asthma Action Plan framework through interactive storytelling and real-world scenarios.
+To provide an engaging, accessible, and educational tool that empowers learners to understand and apply the Asthma Action Plan framework through interactive storytelling, real-world scenarios, and decision-making practice.
 
 ---
 
@@ -18,6 +18,7 @@ Our educational game is designed to help learners achieve the following objectiv
 - **Learn** the specific steps and actions to take in each zone
 - **Recognize** the key differences between the three zones
 - **Apply** asthma management knowledge to real-world scenarios
+- **Practice decision-making** for appropriate actions in each phase
 
 ---
 
@@ -29,7 +30,7 @@ Our educational game is designed to help learners achieve the following objectiv
 - Teachers in health education programs
 
 **Secondary Beneficiaries:**
-- Students learning about asthma management
+- Students learning about asthma management (including young people/children)
 - Healthcare professionals seeking educational resources
 - Community health program coordinators
 
@@ -44,135 +45,199 @@ Our educational game is designed to help learners achieve the following objectiv
 - **Deployment Platform:** Canvas LMS integration
 
 ### Educational Framework
-The project utilizes **narrative-based learning** through a three-zone system:
+The project utilizes **narrative-based learning** through a three-zone system with **decision-making components**:
 
 | Zone | Color | Status | Action Required |
 |------|-------|--------|-----------------|
-| **Green Zone** | 🟢 | Asthma well-controlled | Take preventative medication, continue normal activities |
+| **Green Zone** | 🟢 | Asthma well-controlled | Take everyday preventative medication (modern disc inhaler), continue normal activities |
 | **Yellow Zone** | 🟡 | Warning signs present | Take quick-relief medication, monitor symptoms, contact healthcare provider if needed |
 | **Red Zone** | 🔴 | Medical emergency | Call 911 immediately, use emergency medication |
 
 ---
 
-## 📚 Content Structure
+## 📚 Content Structure - REVISED
 
 ### Story-Based Learning Modules
-The educational experience consists of **9 character-driven stories** (3 per zone) that demonstrate real-world asthma management scenarios:
+**NEW STRUCTURE:** The educational experience will be consolidated to **6 character-driven stories** featuring **2 main characters** progressing through all three zones, plus **1 young person scenario**:
 
-#### Green Zone Stories
-- **Clara:** Video game developer managing asthma while working
-- **Matt:** Campus walk with well-controlled asthma  
-- **Margaret:** Gym workout with proper asthma prevention
+#### Main Character Arc 1 (Adult Professional)
+- **Green:** Professional managing asthma while working
+- **Yellow:** Same character experiencing warning signs
+- **Red:** Same character in emergency situation
 
-#### Yellow Zone Stories
-- **Ryan:** Marathon training with chest tightness
-- **Jackie:** Pollen triggers while outdoors
-- **Lorraine:** Video editor experiencing mild wheezing
+#### Main Character Arc 2 (Active Individual)  
+- **Green:** Individual with well-controlled asthma during activities
+- **Yellow:** Same character with triggered symptoms
+- **Red:** Same character requiring emergency care
 
-#### Red Zone Stories
-- **Madison:** Severe breathing difficulties during lunch
-- **Connor:** Struggling to speak during work call
-- **Nate:** Severe symptoms while sunbathing
+#### Young Person Scenario
+- **Bedroom scene** with environmental trigger (cat on bed)
+- Demonstrates pediatric asthma management
 
-### Interactive Elements
-Each story includes embedded questions that pause the narrative to assess learner understanding and reinforce key concepts.
-
----
-
-## 📈 Current Project Status
-
-### Detailed Development Status
-
-| Zone | Character | Story Description | Script Status | Animation Status | Playposit Status |
-|------|-----------|-------------------|---------------|------------------|------------------|
-| **Green** | Clara | Video game developer managing asthma while working | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/GREEN%20VIDEO%20(Clara)/1_b6owbs7f) | ⏸️ Paused |
-| **Green** | Matt | Campus walk with well-controlled asthma | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_azwnp4nu) | ⏸️ Paused |
-| **Green** | Margaret | Gym workout with proper asthma prevention | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/Green%20Story%3A%20Margret%20/1_a66dco1o) | ⏸️ Paused |
-| **Yellow** | Ryan | Marathon training with chest tightness | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_fhhct0h4) | ⏸️ Paused |
-| **Yellow** | Jackie/Cindy | Pollen triggers while outdoors | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_6a0lbrbh) | ⏸️ Paused |
-| **Yellow** | Lorraine/Ivory | Video editor with mild wheezing | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_y45253v4) | ⏸️ Paused |
-| **Red** | Madison/Adina | Severe breathing difficulties during lunch | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_893b5mnx) | ⏸️ Paused |
-| **Red** | Connor/Kyle | Struggling to speak during work call | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [For Review](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_8i9cy5ko) | ⏸️ Paused |
-| **Red** | Nate | Severe symptoms while sunbathing | 📋 [For Review](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | ⏸️ Paused | ⏸️ Paused |
-
-### Development Progress Summary
-- **Scripts:** 9/9 For Review (100% drafted, awaiting feedback)
-- **Animations:** 8/9 For Review (89% completed, awaiting feedback)
-- **Playposit Interactive Elements:** 0/9 Paused (interactive quiz integration not started)
-- Each story includes interactive questions asking learners to identify which phase the character is experiencing
-
-### Key Milestones Achieved
-- Comprehensive educational content research completed
-- Full narrative framework established
-- Character development and story scripting finished
-- Professional animation production nearly complete
-- Technical architecture identified and partially implemented
+### Enhanced Interactive Elements
+Each story includes:
+- **Phase Identification:** "What phase is the character in?" with single-zone traffic light visual
+- **Decision Making:** "What should I do?" with multiple action selection
+- **Treatment Visualization:** Prominent inhaler imagery and proper medication use
 
 ---
 
-## ⚠️ Current Challenges
+## 📈 Current Project Status - UPDATED
 
-### Technical Issues
-- **Kaltura-Playposit Integration:** Difficulty importing animations for interactive element creation
-- **Access Permissions:** Student worker access limitations affecting tool integration
-- **Final Animation:** One remaining animation pending completion
+### Development Progress
+- ✅ **Learning objectives defined** (100% complete)
+- ✅ **Content research completed** (100% complete)
+- 🔄 **Script development** (9/9 stories drafted, feedback received, consolidation to 6 needed)
+- 🔄 **Animation production** (8/9 completed, major revisions needed based on feedback)
+- ⏸️ **Interactive integration** (design updated, implementation pending)
+- ⏸️ **Canvas deployment** (pending completion of revisions)
 
-### Resource Considerations
-- Student worker (Adi Barbut) completed work May 8th - transition needed for remaining tasks
-- Technical support required for platform integrations
-- Review and feedback process for completed content
+### Recent Achievements
+- **Accessibility Resolved:** Kenny made all videos accessible on Kaltura (yellow and red videos now public)
+- **Stakeholder Feedback Received:** Comprehensive review completed with detailed improvement guidance
+- **Structure Refined:** Decision to consolidate to 6 videos with 2 main character arcs
 
 ---
 
-## 🔄 Next Steps
+## 🔄 Animation Feedback & Action Items
 
-### Immediate Priorities
-1. **Content Review:** Stakeholder feedback on completed scripts and animations
-2. **Technical Resolution:** Address Kaltura-Playposit integration challenges
-3. **Final Animation:** Complete remaining Red Zone story
-4. **Interactive Development:** Create embedded quiz elements for each story
+### Green Zone Videos
+**Status:** Needs Enhancement
+- **Issue:** Scenes appear barren and lack fullness
+- **Action Required:** Add environmental details and context
 
-### Implementation Phase
-1. **Integration Testing:** Ensure seamless Canvas LMS embedding
-2. **User Testing:** Pilot with target audience
-3. **Refinement:** Iterate based on feedback
-4. **Deployment:** Full Canvas integration and rollout
+### Yellow Zone Videos
+**Ryan/Cindy Video:**
+- **Status:** ✅ Excellent - approved imagery and scenario
+- **Strengths:** Great heavy breathing animation, effective scenario
+
+**Lorraine/Ivory Video:**
+- **Issue:** Character focus unclear (presenter vs. attendee confusion)
+- **Action Required:** Reframe and zoom in on main character
+
+**Ivory Bedroom Scene:**
+- **Strengths:** Excellent bedroom design, great bookcase
+- **Issues:** Unclear "zzz" symbolism, inhaler treatment needed
+- **Action Required:** Clarify sleep connection, enhance inhaler prominence
+
+### Red Zone Videos
+**Adina Video:**
+- **Issues:** Shivering doesn't convey asthma symptoms appropriately
+- **Action Required:** Replace with coughing, sneezing, or heavy breathing; zoom in on character; add cat to bed
+
+**Nate/Kyle Video:**
+- **Issues:** Heart attack symptoms inappropriate, no clear trigger shown
+- **Action Required:** Add indoor trigger (cleaning chemicals - bucket/mop), revise symptom portrayal
+
+---
+
+## 🎯 General Animation Improvements
+
+### High Priority
+- **Inhaler Prominence:** Enlarge inhaler in character's hand or show in thought bubble
+- **Traffic Light Visual:** Show only active zone color, not all three colors
+- **Character Focus:** Zoom in on main characters for clarity
+- **Symptom Accuracy:** Use appropriate asthma symptom animations
+
+### Medication Differentiation
+- **Green Zone:** Modern disc inhaler for everyday medication
+- **Yellow/Red Zones:** Traditional rescue inhaler
+- **Visual Treatment:** Colleen to provide approved inhaler imagery
+
+### Representation & Accuracy
+- **Healthcare Providers:** Use diverse representation (not just white male doctors)
+- **Medical Instructions:** Use quotation marks when showing doctor's instructions
+- **Environmental Triggers:** Include appropriate trigger sources
+
+### Lower Priority
+- **Emotional Triggers:** Consider adding stress situations as potential triggers
+
+---
+
+## 🔧 Technical Implementation Updates
+
+### Playposit Structure
+- **2 Playposit Containers:** Each housing green, yellow, red videos for modularity
+- **Playlist Format:** Allows individual video replacement without full rebuild
+- **Enhanced Interactivity:** Decision-making components added to quiz structure
+
+### Production Workflow
+- **PowToon Automation:** Explore automated script process features
+- **Voiceover Integration:** Karen or Colleen voiceover, or AI-generated options
+- **Timing Synchronization:** Match voiceover with animation timing
+
+---
+
+## 📅 Project Timeline & Next Steps
+
+### Immediate Actions (Pre-July 3rd Week Meeting)
+1. **Script Consolidation:** Revise 9 stories into 6 character arc format
+2. **Animation Revisions:** Implement feedback on existing videos
+3. **Asset Collection:** Receive approved inhaler imagery from Colleen
+4. **Young Person Scenario:** Develop bedroom scene with cat trigger
+
+### Meeting Schedule
+- **Next Review:** 3rd week of July
+- **Live Editing Session:** GRID Lab demonstration for Colleen (process sharing)
+
+---
+
+## 🤝 Process Improvement Insights
+
+### Stakeholder Engagement Lessons
+**Identified Improvement Areas:**
+- Include stakeholders at each development stage:
+  - **Research Phase:** Tool evaluation and learning objective validation
+  - **Concept Phase:** Game concept approval
+  - **Script Writing Phase:** Scenario validation with course materials
+  - **Storyboard Phase:** Flow approval
+  - **Animation Phase:** Visual review (current stage)
+
+### Resource Integration
+- **Course Materials Integration:** Link to existing asthma trigger resources needed during script development
+- **Subject Matter Expertise:** Earlier integration of clinical knowledge
+- **Process Documentation:** Map Instructional Designer + Subject Matter Expert + Game Development workflow
 
 ---
 
 ## 📞 Project Contacts
 
 **Key Stakeholders:**
-- Colleen
-- Karen
+- **Colleen:** Subject Matter Expert, Voiceover Candidate
+- **Karen:** Project Stakeholder, Voiceover Candidate  
+- **Kenny:** Technical Support 
 
 **Development Team:**
-- Project Lead: Kenny Chen
-- Former Student Developer: Adi Barbut (completed May 8th, 2025)
+- **Project Lead:** Kenny
+- **Former Student Developer:** Adi (completed May 8th) - noted improvement over animation series
 
 ---
 
-## 📁 Quick Links
+## 📁 Resources & Links
 
-- [Project Scripts](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz)
-- [Animation Library](https://rutgers.mediaspace.kaltura.com/) (Kaltura MediaSpace)
-- [Canvas Integration Guide](#) (Coming Soon)
-- [User Testing Protocol](#) (Coming Soon)
+- **Project Scripts:** [Google Doc](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz)
+- **Animation Library:** [Kaltura MediaSpace](https://rutgers.mediaspace.kaltura.com/) (All videos now accessible)
+- **Course Materials:** [Common Asthma Triggers](https://rutgers.instructure.com/courses/348968/pages/explore-common-asthma-triggers?module_item_id=11809570)
+- **GRID Lab:** Live editing session location
 
 ---
 
 ## 🎯 Project Impact
 
 ### Educational Value
-This project addresses a critical health education need, providing accessible, engaging content that can improve asthma management knowledge and potentially save lives through better emergency response understanding.
+This project addresses critical health education needs through:
+- **Decision-Making Practice:** Real-world scenario application
+- **Visual Learning:** Traffic light metaphor reinforcement  
+- **Diverse Representation:** Inclusive character and provider representation
+- **Age-Appropriate Content:** Including young person perspectives
 
 ### Innovation Aspects
-- **Narrative Learning:** Combines storytelling with health education
-- **Multi-Platform Integration:** Seamlessly connects animation, interactivity, and LMS
-- **Real-World Application:** Uses relatable scenarios to reinforce learning
-- **Scalable Design:** Can be adapted for other health education topics
+- **Character Arc Storytelling:** Following individuals through multiple phases
+- **Modular Design:** Playposit container system for easy updates
+- **Multi-Modal Learning:** Visual, auditory, and interactive components
+- **Stakeholder-Informed Development:** Continuous feedback integration
 
 ---
 
-*Last Updated: [Current Date]*  
-*Project Status: Development Phase - Awaiting Review*
+*Last Updated: July 2, 2025*  
+*Project Status: Revision Phase - Implementing Stakeholder Feedback*
