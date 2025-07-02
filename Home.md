@@ -74,6 +74,22 @@ The project utilizes **narrative-based learning** through a three-zone system wi
 - **Bedroom scene** with environmental trigger (cat on bed)
 - Demonstrates pediatric asthma management
 
+### Current Video Development Status
+
+| Zone | Character | Story Description | Script Status | Animation Status | Playposit Status |
+|------|-----------|-------------------|---------------|------------------|------------------|
+| **Green** | Clara | Video game developer managing asthma while working | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/GREEN%20VIDEO%20(Clara)/1_b6owbs7f) | ⏸️ Paused |
+| **Green** | Matt | Campus walk with well-controlled asthma | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_azwnp4nu) | ⏸️ Paused |
+| **Green** | Margaret | Gym workout with proper asthma prevention | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/Green%20Story%3A%20Margret%20/1_a66dco1o) | ⏸️ Paused |
+| **Yellow** | Ryan | Marathon training with chest tightness | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_fhhct0h4) | ⏸️ Paused |
+| **Yellow** | Jackie/Cindy | Pollen triggers while outdoors | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_6a0lbrbh) | ⏸️ Paused |
+| **Yellow** | Lorraine/Ivory | Video editor with mild wheezing | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_y45253v4) | ⏸️ Paused |
+| **Red** | Madison/Adina | Severe breathing difficulties during lunch | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_893b5mnx) | ⏸️ Paused |
+| **Red** | Connor/Kyle | Struggling to speak during work call | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | 📋 [Reviewed 7/2/25 - Awaiting Script Update](https://rutgers.mediaspace.kaltura.com/media/untitled-1/1_8i9cy5ko) | ⏸️ Paused |
+| **Red** | Nate | Severe symptoms while sunbathing | 🔄 [Revision in Progress](https://docs.google.com/document/d/1KUGajZJirBaQbgycRJ4QuKiKsxjSVr-w5qxe097vHBk/edit?tab=t.krsjxnxachfz) | ⏸️ Paused | ⏸️ Paused |
+
+**Note:** All videos are now publicly accessible on Kaltura following Kenny's recent access updates. The table above shows current status - videos will be consolidated into 6 stories following stakeholder script review.
+
 ### Enhanced Interactive Elements
 Each story includes:
 - **Phase Identification:** "What phase is the character in?" with single-zone traffic light visual
@@ -205,10 +221,10 @@ Each story includes:
 **Key Stakeholders:**
 - **Colleen:** Subject Matter Expert, Voiceover Candidate
 - **Karen:** Project Stakeholder, Voiceover Candidate  
-- **Kenny:** Technical Support 
+- **Kenny:** Technical Support (Kaltura access management)
 
 **Development Team:**
-- **Project Lead:** Kenny
+- **Project Lead:** [Your Name]
 - **Former Student Developer:** Adi (completed May 8th) - noted improvement over animation series
 
 ---
@@ -239,5 +255,5 @@ This project addresses critical health education needs through:
 
 ---
 
-*Last Updated: July 2, 2025*  
+*Last Updated: July 2025*  
 *Project Status: Revision Phase - Implementing Stakeholder Feedback*
