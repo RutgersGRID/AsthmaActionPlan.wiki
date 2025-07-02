@@ -224,7 +224,7 @@ Each story includes:
 - **Kenny:** Technical Support (Kaltura access management)
 
 **Development Team:**
-- **Project Lead:** [Your Name]
+- **Project Lead:** Kenny 
 - **Former Student Developer:** Adi (completed May 8th) - noted improvement over animation series
 
 ---
@@ -255,5 +255,5 @@ This project addresses critical health education needs through:
 
 ---
 
-*Last Updated: July 2025*  
+*Last Updated: July 2, 2025*  
 *Project Status: Revision Phase - Implementing Stakeholder Feedback*
